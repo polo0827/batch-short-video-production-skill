@@ -1,0 +1,32 @@
+{
+  "video_id": "V01",
+  "title": "",
+  "industry_preset": "",
+  "source_clips": [],
+  "target": {
+    "platforms": ["douyin", "xiaohongshu", "wechat_channels"],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "max_duration_seconds": null
+  },
+  "style": {
+    "caption_font": "Alibaba PuHuiTi or licensed bold sans-serif",
+    "safe_area_bottom_px": 260,
+    "primary_accent": "#FF6A00",
+    "secondary_accent": "#2563FF",
+    "caption_box": "none"
+  },
+  "audio": {
+    "voiceover": "",
+    "bgm": "",
+    "sfx": []
+  },
+  "external_assets": {
+    "stock": [],
+    "ai_images": [],
+    "fonts": [],
+    "music": [],
+    "sfx": []
+  }
+}

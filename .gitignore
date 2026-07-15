@@ -1,0 +1,63 @@
+# Raw and private media
+raw/
+素材/
+source/
+sources/
+footage/
+media/
+input/
+inputs/
+
+# Render outputs
+output/
+outputs/
+renders/
+exports/
+dist/
+tmp/
+temp/
+cache/
+
+# Large media files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.aac
+*.flac
+*.m4a
+
+# Licensed assets should not be committed by default
+assets/fonts/*
+assets/music/*
+assets/sfx/*
+!assets/fonts/.gitkeep
+!assets/music/.gitkeep
+!assets/sfx/.gitkeep
+
+# Local config and secrets
+.env
+.env.*
+config.local.json
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / HyperFrames
+node_modules/
+.hyperframes/
+.tools/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

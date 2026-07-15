@@ -1,0 +1,7 @@
+interface:
+  display_name: "Batch Short Video Production"
+  short_description: "Plan, script, and produce batches of short videos from raw footage."
+  brand_color: "#2563FF"
+  default_prompt: "Use $batch-short-video-production to analyze my素材库, plan short-video themes, write scripts first, then produce editable cut plans and exports."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,39 @@
+{
+  "project_name": "batch-short-video-production",
+  "industry_preset": "basketball-training",
+  "platforms": ["douyin", "xiaohongshu", "wechat_channels"],
+  "default_export": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "style": {
+    "tone": "clean, professional, energetic, practical",
+    "caption_font": "Alibaba PuHuiTi or licensed bold sans-serif",
+    "caption_safe_area_bottom_px": 260,
+    "accent_colors": {
+      "primary_orange": "#FF6A00",
+      "science_blue": "#2563FF",
+      "white": "#FFFFFF",
+      "dark": "#111827"
+    },
+    "caption_box": "none by default",
+    "transition_style": ["clean cut", "match cut", "speed cut", "motion wipe", "subtle flash", "graphic reveal"]
+  },
+  "audio": {
+    "voiceover_language": "zh-CN",
+    "bgm_style": "modern light sport, clean beat, not overpowering",
+    "duck_bgm_under_voiceover_db": -16,
+    "sfx_style": "minimal pop, whoosh, hit, click, logo reveal"
+  },
+  "rules": {
+    "script_first": true,
+    "clips_per_video": "3-5",
+    "external_assets": "commercially usable only",
+    "ai_images": "use when an explanation graphic is cleaner than overlaying crude shapes on footage",
+    "privacy": "blur or avoid minors, faces, private info, and unrelated bystanders unless consent is confirmed"
+  }
+}
